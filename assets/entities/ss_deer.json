@@ -1,0 +1,379 @@
+﻿{"frames": {
+
+"deer_dead_0000":
+{
+	"frame": {"x":192,"y":1,"w":162,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":162,"h":169},
+	"sourceSize": {"w":162,"h":169}
+},
+"deer_dead_0001":
+{
+	"frame": {"x":355,"y":1,"w":162,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":162,"h":169},
+	"sourceSize": {"w":162,"h":169}
+},
+"deer_dead_0002":
+{
+	"frame": {"x":355,"y":1,"w":162,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":162,"h":169},
+	"sourceSize": {"w":162,"h":169}
+},
+"deer_dead_0003":
+{
+	"frame": {"x":518,"y":1,"w":162,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":162,"h":169},
+	"sourceSize": {"w":162,"h":169}
+},
+"deer_dead_0004":
+{
+	"frame": {"x":518,"y":1,"w":162,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":162,"h":169},
+	"sourceSize": {"w":162,"h":169}
+},
+"deer_jump_0000":
+{
+	"frame": {"x":840,"y":325,"w":133,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":169},
+	"sourceSize": {"w":133,"h":169}
+},
+"deer_jump_0001":
+{
+	"frame": {"x":840,"y":325,"w":133,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":169},
+	"sourceSize": {"w":133,"h":169}
+},
+"deer_jump_0002":
+{
+	"frame": {"x":163,"y":333,"w":133,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":169},
+	"sourceSize": {"w":133,"h":169}
+},
+"deer_jump_0003":
+{
+	"frame": {"x":163,"y":333,"w":133,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":169},
+	"sourceSize": {"w":133,"h":169}
+},
+"deer_jump_0004":
+{
+	"frame": {"x":1,"y":349,"w":133,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":169},
+	"sourceSize": {"w":133,"h":169}
+},
+"deer_jump_0005":
+{
+	"frame": {"x":1,"y":349,"w":133,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":169},
+	"sourceSize": {"w":133,"h":169}
+},
+"deer_jump_0006":
+{
+	"frame": {"x":297,"y":333,"w":133,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":169},
+	"sourceSize": {"w":133,"h":169}
+},
+"deer_jump_0007":
+{
+	"frame": {"x":297,"y":333,"w":133,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":169},
+	"sourceSize": {"w":133,"h":169}
+},
+"deer_jump_0008":
+{
+	"frame": {"x":431,"y":333,"w":133,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":169},
+	"sourceSize": {"w":133,"h":169}
+},
+"deer_jump_0009":
+{
+	"frame": {"x":431,"y":333,"w":133,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":169},
+	"sourceSize": {"w":133,"h":169}
+},
+"deer_jump_0010":
+{
+	"frame": {"x":431,"y":333,"w":133,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":169},
+	"sourceSize": {"w":133,"h":169}
+},
+"deer_jump_0011":
+{
+	"frame": {"x":431,"y":333,"w":133,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":169},
+	"sourceSize": {"w":133,"h":169}
+},
+"deer_jump_0012":
+{
+	"frame": {"x":431,"y":333,"w":133,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":169},
+	"sourceSize": {"w":133,"h":169}
+},
+"deer_jump_0013":
+{
+	"frame": {"x":431,"y":333,"w":133,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":169},
+	"sourceSize": {"w":133,"h":169}
+},
+"deer_jump_0014":
+{
+	"frame": {"x":431,"y":333,"w":133,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":169},
+	"sourceSize": {"w":133,"h":169}
+},
+"deer_jump_0015":
+{
+	"frame": {"x":431,"y":333,"w":133,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":169},
+	"sourceSize": {"w":133,"h":169}
+},
+"deer_jump_0016":
+{
+	"frame": {"x":431,"y":333,"w":133,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":169},
+	"sourceSize": {"w":133,"h":169}
+},
+"deer_jump_0017":
+{
+	"frame": {"x":431,"y":333,"w":133,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":169},
+	"sourceSize": {"w":133,"h":169}
+},
+"deer_jump_0018":
+{
+	"frame": {"x":431,"y":333,"w":133,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":169},
+	"sourceSize": {"w":133,"h":169}
+},
+"deer_jump_0019":
+{
+	"frame": {"x":431,"y":333,"w":133,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":169},
+	"sourceSize": {"w":133,"h":169}
+},
+"deer_jump_0020":
+{
+	"frame": {"x":431,"y":333,"w":133,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":169},
+	"sourceSize": {"w":133,"h":169}
+},
+"deer_jump_0021":
+{
+	"frame": {"x":431,"y":333,"w":133,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":169},
+	"sourceSize": {"w":133,"h":169}
+},
+"deer_jump_0022":
+{
+	"frame": {"x":431,"y":333,"w":133,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":169},
+	"sourceSize": {"w":133,"h":169}
+},
+"deer_jump_0023":
+{
+	"frame": {"x":431,"y":333,"w":133,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":169},
+	"sourceSize": {"w":133,"h":169}
+},
+"deer_jump_0024":
+{
+	"frame": {"x":431,"y":333,"w":133,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":169},
+	"sourceSize": {"w":133,"h":169}
+},
+"deer_run_0000":
+{
+	"frame": {"x":681,"y":1,"w":161,"h":161},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":161,"h":161},
+	"sourceSize": {"w":161,"h":161}
+},
+"deer_run_0001":
+{
+	"frame": {"x":681,"y":1,"w":161,"h":161},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":161,"h":161},
+	"sourceSize": {"w":161,"h":161}
+},
+"deer_run_0002":
+{
+	"frame": {"x":843,"y":1,"w":161,"h":161},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":161,"h":161},
+	"sourceSize": {"w":161,"h":161}
+},
+"deer_run_0003":
+{
+	"frame": {"x":843,"y":1,"w":161,"h":161},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":161,"h":161},
+	"sourceSize": {"w":161,"h":161}
+},
+"deer_run_0004":
+{
+	"frame": {"x":681,"y":163,"w":161,"h":161},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":161,"h":161},
+	"sourceSize": {"w":161,"h":161}
+},
+"deer_run_0005":
+{
+	"frame": {"x":843,"y":163,"w":161,"h":161},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":161,"h":161},
+	"sourceSize": {"w":161,"h":161}
+},
+"deer_run_0006":
+{
+	"frame": {"x":843,"y":163,"w":161,"h":161},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":161,"h":161},
+	"sourceSize": {"w":161,"h":161}
+},
+"deer_run_0007":
+{
+	"frame": {"x":192,"y":171,"w":161,"h":161},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":161,"h":161},
+	"sourceSize": {"w":161,"h":161}
+},
+"deer_run_0008":
+{
+	"frame": {"x":192,"y":171,"w":161,"h":161},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":161,"h":161},
+	"sourceSize": {"w":161,"h":161}
+},
+"deer_run_0009":
+{
+	"frame": {"x":1,"y":187,"w":161,"h":161},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":161,"h":161},
+	"sourceSize": {"w":161,"h":161}
+},
+"deer_run_0010":
+{
+	"frame": {"x":354,"y":171,"w":161,"h":161},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":161,"h":161},
+	"sourceSize": {"w":161,"h":161}
+},
+"deer_run_0011":
+{
+	"frame": {"x":354,"y":171,"w":161,"h":161},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":161,"h":161},
+	"sourceSize": {"w":161,"h":161}
+},
+"deer_run_0012":
+{
+	"frame": {"x":516,"y":171,"w":161,"h":161},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":161,"h":161},
+	"sourceSize": {"w":161,"h":161}
+},
+"deer_run_0013":
+{
+	"frame": {"x":516,"y":171,"w":161,"h":161},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":161,"h":161},
+	"sourceSize": {"w":161,"h":161}
+},
+"deer_run_0014":
+{
+	"frame": {"x":678,"y":325,"w":161,"h":161},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":161,"h":161},
+	"sourceSize": {"w":161,"h":161}
+},
+"stolb_0000":
+{
+	"frame": {"x":1,"y":1,"w":190,"h":185},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":190,"h":185},
+	"sourceSize": {"w":190,"h":185}
+}},
+"meta": {
+	"app": "Adobe Flash CS6",
+	"version": "12.0.2.529",
+	"image": "ss_deer.png",
+	"format": "RGBA8888",
+	"size": {"w":1024,"h":1024},
+	"scale": "1"
+}
+}
